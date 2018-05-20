@@ -1,1 +1,2 @@
-Welcome to the Curso-Basico-de-PHP wiki!
+Bienvenido al Curso Básico de PHP, en este repositorio podran encontrar el codigo de cada uno de los capitulos [Visitar Blog de BackHome](https://brandonaxellruiz.ml/)
+![PhpLogo](https://brandonaxellruiz.ml/images/PHP.jpg)
